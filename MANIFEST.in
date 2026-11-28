@@ -1,0 +1,3 @@
+include README.md LICENSE NOTICE docs/licensing.md
+recursive-include third_party_licenses *
+include src/dcm2niix_py/foreign/README.md

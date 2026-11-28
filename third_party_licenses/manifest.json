@@ -1,0 +1,91 @@
+{
+  "upstream_commit": "98ecd0bec9a1dfabd77b2be8c54c3bae97b92a55",
+  "notices": [
+    {
+      "notice": "dcm2niix.txt",
+      "upstream_file": "license.txt",
+      "start_line": 1,
+      "end_line": 44,
+      "sha256": "a423e1c074ff39d9c22843489dd81bbaf42d4fa243fd785f8e96ce084db2e503"
+    },
+    {
+      "notice": "nifti-public-domain.txt",
+      "upstream_file": "console/nifti1_io_core.cpp",
+      "start_line": 1,
+      "end_line": 16,
+      "sha256": "4e8230577f6359368959d409917ffb54c06ce7924168b857f1e0f752c114549a"
+    },
+    {
+      "notice": "nifti-header-notice.txt",
+      "upstream_file": "console/nifti1.h",
+      "start_line": 1,
+      "end_line": 50,
+      "sha256": "f3dd2f94e6e251711ec016fc19b3aca8416992f7ae032383ec95d39ab30c30a4"
+    },
+    {
+      "notice": "nanojpeg-MIT.txt",
+      "upstream_file": "console/ujpeg.cpp",
+      "start_line": 1,
+      "end_line": 23,
+      "sha256": "d7ddb3962be66b95e8de930f85def00c9523b024701aad262ce707b3077290f0"
+    },
+    {
+      "notice": "CharLS.txt",
+      "upstream_file": "console/charls/License.txt",
+      "start_line": 1,
+      "end_line": 29,
+      "sha256": "518ffa888cceafe2d7c226a7c5b21c1967bd6d5161c2df9d63ebdf9ace216f14"
+    },
+    {
+      "notice": "miniz-unlicense.txt",
+      "upstream_file": "console/miniz.c",
+      "start_line": 4900,
+      "end_line": 4925,
+      "sha256": "6a872e74952f8f332fc8eec087bf08ada61c4ef5cab5266de3a6dfb3e0ee309e"
+    },
+    {
+      "notice": "cJSON-MIT.txt",
+      "upstream_file": "console/cJSON.cpp",
+      "start_line": 1,
+      "end_line": 22,
+      "sha256": "cf3f1ab8292fa2eee9ef8ccd5b674ff6e40a55e5bc8c00ab1f384b89e32987c6"
+    },
+    {
+      "notice": "tinydir-BSD-2-Clause.txt",
+      "upstream_file": "console/tinydir.h",
+      "start_line": 1,
+      "end_line": 24,
+      "sha256": "f4ff8c01f9ecfc1c3d404d87619e4abf7bd9d51a98d04df604d8f3daf848eb29"
+    },
+    {
+      "notice": "memmem-BSD-3-Clause.txt",
+      "upstream_file": "console/nii_dicom_batch.cpp",
+      "start_line": 497,
+      "end_line": 523,
+      "sha256": "18c1716ee11281cbbf7eb64006286f246a3c01bbaf8d58c5a6ad2b39b58376ea"
+    },
+    {
+      "notice": "base64-notice.txt",
+      "upstream_file": "console/base64.cpp",
+      "start_line": 1,
+      "end_line": 7,
+      "sha256": "96770cd4919ff29004148c45719d8d072c072a0992a8da9218c06159d5215f60"
+    },
+    {
+      "notice": "ucm-notice.txt",
+      "upstream_file": "console/ucm.cmake",
+      "start_line": 1,
+      "end_line": 11,
+      "sha256": "7993b3986ac3dac890b85e8c2d40fadd1279b2252cc1c052a62158e4f5609f10"
+    }
+  ],
+  "external_notices": [
+    {
+      "notice": "yaml-cpp-MIT.txt",
+      "upstream_repository": "https://github.com/jbeder/yaml-cpp",
+      "upstream_commit": "0579ae3d976091d7d664aa9d2527e0d0cff25763",
+      "upstream_file": "LICENSE",
+      "sha256": "aa6fcc27be034e41e21dd832f9175bfe694a48491d9e14ff0fa278e19ad14f1b"
+    }
+  ]
+}

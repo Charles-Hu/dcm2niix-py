@@ -1,0 +1,50 @@
+/** \file nifti1.h
+	\brief Official definition of the nifti1 header.  Written by Bob Cox, SSCC, NIMH.
+
+	HISTORY:
+
+		29 Nov 2007 [rickr]
+		   - added DT_RGBA32 and NIFTI_TYPE_RGBA32
+		   - added NIFTI_INTENT codes:
+				TIME_SERIES, NODE_INDEX, RGB_VECTOR, RGBA_VECTOR, SHAPE
+
+		08 Mar 2019 [PT,DRG]
+		   - Updated to include [qs]form_code = 5
+
+ */
+
+#ifndef _NIFTI_HEADER_
+#define _NIFTI_HEADER_
+
+/*****************************************************************************
+ ** This file defines the "NIFTI-1" header format.               **
+ ** It is derived from 2 meetings at the NIH (31 Mar 2003 and    **
+ ** 02 Sep 2003) of the Data Format Working Group (DFWG),        **
+ ** chartered by the NIfTI (Neuroimaging Informatics Technology  **
+ ** Initiative) at the National Institutes of Health (NIH).      **
+ **--------------------------------------------------------------**
+ ** Neither the National Institutes of Health (NIH), the DFWG,   **
+ ** nor any of the members or employees of these institutions    **
+ ** imply any warranty of usefulness of this material for any    **
+ ** purpose, and do not assume any liability for damages,        **
+ ** incidental or otherwise, caused by any use of this document. **
+ ** If these conditions are not acceptable, do not use this!     **
+ **--------------------------------------------------------------**
+ ** Author:   Robert W Cox (NIMH, Bethesda)                      **
+ ** Advisors: John Ashburner (FIL, London),                      **
+ **           Stephen Smith (FMRIB, Oxford),                     **
+ **           Mark Jenkinson (FMRIB, Oxford)                     **
+ ******************************************************************************/
+
+/*---------------------------------------------------------------------------*/
+/* Note that the ANALYZE 7.5 file header (dbh.h) is
+		 (c) Copyright 1986-1995
+		 Biomedical Imaging Resource
+		 Mayo Foundation
+   Incorporation of components of dbh.h are by permission of the
+   Mayo Foundation.
+
+   Changes from the ANALYZE 7.5 file header in this file are released to the
+   public domain, including the functional comments and any amusing asides.
+-----------------------------------------------------------------------------*/
+

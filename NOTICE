@@ -1,0 +1,74 @@
+dcm2niix-py is an independent Python port of dcm2niix.
+It is not an official release of, or endorsed by, the upstream project.
+
+Upstream: https://github.com/rordenlab/dcm2niix
+Target release: v1.0.20241211
+Target commit: 98ecd0bec9a1dfabd77b2be8c54c3bae97b92a55
+Copyright (c) 2014-2021 Chris Rorden. All rights reserved.
+The Software has been developed for research purposes only and is not a clinical tool.
+
+The complete original license and disclaimer are retained in
+third_party_licenses/dcm2niix.txt. Translations retain the applicable original
+terms. Original project contributions are separately available under BSD-2-Clause.
+
+NIfTI math: Robert W Cox (SSCC/DIRP/NIMH/NIH/DHHS), August 2003;
+extended by Chris Rorden (2014), retaining the public-domain terms.
+The NIfTI header also acknowledges ANALYZE 7.5 components, copyright
+1986-1995 Biomedical Imaging Resource, Mayo Foundation, incorporated by permission.
+
+The scalar and RGB JPEG baseline decoders translate NanoJPEG 1.3.5 from console/ujpeg.cpp.
+Copyright (c) 2009-2016 Martin J. Fiedler. Its MIT license and disclaimer are
+retained in third_party_licenses/nanojpeg-MIT.txt.
+The DICOM item selection in decoding/jpeg_baseline.py follows readDICOMx and
+nii_loadImgJPEG50 in console/nii_dicom.cpp at the target commit above.
+It retains Chris Rorden's BSD-3-Clause terms in third_party_licenses/dcm2niix.txt.
+
+Internal gzip translates the DEFLATE compressor of miniz 1.15 by Rich Geldreich.
+Its minimum-redundancy algorithm credits Alistair Moffat and Jyrki Katajainen.
+The upstream public-domain dedication is retained in third_party_licenses/miniz-unlicense.txt.
+
+Additional upstream notices are preserved in
+third_party_licenses/. Their presence does not mean the corresponding codec or
+component has been ported or is distributed as executable code. Optional external
+libraries are not bundled. See docs/licensing.md for component-specific status.
+
+The Windows equal-key sort in dicom/ucrt_sort.py translates Microsoft's UCRT
+qsort implementation. Copyright (c) Microsoft Corporation. Distributed under
+the MIT License retained in third_party_licenses/microsoft_ucrt.txt.
+
+The JNIfTI text writer follows number formatting in cJSON, Copyright (c)
+2009–2017 Dave Gamble and cJSON contributors. The full MIT License is
+included in third_party_licenses/cJSON-MIT.txt.
+
+Directory enumeration and sorted rename follow the tinydir implementation,
+Copyright (c) 2013-2014 Cong Xu. Its BSD-2-Clause license is retained in
+third_party_licenses/tinydir-BSD-2-Clause.txt.
+
+Please acknowledge the original authors and cite:
+Li X, Morgan PS, Ashburner J, Smith J, Rorden C (2016).
+The first step for neuroimaging data analysis: DICOM to NIfTI conversion.
+Journal of Neuroscience Methods 264:47-56.
+https://doi.org/10.1016/j.jneumeth.2016.03.001
+
+Per-module source comments identify translated functions. No original executable or compiled dcm2niix library is a runtime
+dependency of this Python project.
+
+The YAML batch frontend follows console/main_console_batch.cpp, including
+Benjamin Irving's 2016 batch contribution under the upstream BSD-3-Clause terms.
+Its scalar conversion semantics follow yaml-cpp 0.7.0, Copyright (c) 2008-2015
+Jesse Beder, MIT. See third_party_licenses/yaml-cpp-MIT.txt.
+The optional PyYAML parser is separately installed with its own MIT license.
+
+The macOS equal-key sort in dicom/darwin_sort.py translates Apple's Libc
+qsort.c and heapsort.c. Copyright (c) 1991, 1992, 1993 The Regents of the
+University of California. BSD-3-Clause. The notices from both source files
+are reproduced in third_party_licenses/apple_libc_sort.txt.
+
+On upstream platforms that use Cloudflare zlib, this port uses Python's
+standard-library zlib to write lossless compressed streams. The reference
+component's notice is retained in third_party_licenses/Cloudflare-zlib.txt.
+
+The optional imagecodecs distribution provides OpenJPEG and CharLS for selected
+DICOM pixel decoding paths. See third_party_licenses/OpenJPEG-2.5.4.txt and
+third_party_licenses/CharLS.txt for the retained reference component notices.
+The dependency distribution carries the notices for its own binaries.

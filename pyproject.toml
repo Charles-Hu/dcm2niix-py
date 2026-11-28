@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dcm2niix-py"
+version = "0.1.0.dev0"
+description = "Independent, equivalence-first Python port of dcm2niix (Stage I, partial CT and MR support)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "BSD-2-Clause AND BSD-3-Clause AND MIT AND Unlicense AND Zlib"
+license-files = ["LICENSE", "NOTICE", "third_party_licenses/*"]
+dependencies = ["numpy>=1.26", "pydicom>=3.0", "nibabel>=5.3"]
+classifiers = ["Development Status :: 2 - Pre-Alpha", "Programming Language :: Python :: 3"]
+
+[project.optional-dependencies]
+codecs = ["imagecodecs==2025.11.11"]
+batch = ["PyYAML==6.0.3"]
+
+[project.scripts]
+dcm2niix-py = "dcm2niix_py.cli:main"
+dcm2niibatch-py = "dcm2niix_py.batch:main"
+
+[tool.setuptools]
+include-package-data = false
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false
